@@ -4,14 +4,14 @@ public class Problem1 {
     private String name;
     private String address;
     private String position;
-    private float salary;
+    private double salary;
 
 
     public Problem1(
             String name,
             String address,
             String position,
-            float salary
+            double salary
     ){
         this.name = name;
         this.address = address;
@@ -20,18 +20,13 @@ public class Problem1 {
     }
 
 
-    public Problem1(
-            String name,
-            String address,
-            String position,
-            float salary,
-            int absent
-    ){
-        this.name = name;
-        this.address = address;
-        this.position = position;
-        this.salary = salary-(absent*500);
+    public Problem1(String name, String address, String position, double salary, int absent) {
+        this(name, address, position, salary);
+        calculateSalary(absent);
+    }
 
+    public void calculateSalary(int absent){
+        this.salary = this.salary-(absent*500);
     }
 
 
@@ -47,7 +42,7 @@ public class Problem1 {
         return position;
     }
 
-    public float getSalary(){
+    public double getSalary(){
         return salary;
     }
 
