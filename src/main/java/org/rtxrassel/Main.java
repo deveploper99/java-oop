@@ -52,8 +52,11 @@ public class Main {
 //        System.out.println("Employee Selary:" +employeeSelary1.getSelary());
 //
 
-        Problem1 employee1 = new Problem1("Rassel Hassan","Rangpur","juniar dev",5000f);
+        Problem1 employee1 = new Problem1("Rassel Hassan","Rangpur","juniar dev",30000f,10);
         System.out.println("Employee Name: "+employee1.getName());
+        System.out.println("Employee Address: "+employee1.getAddress());
+        System.out.println("Employee Position: "+employee1.getPosition());
+        System.out.println("Employee Salary: "+employee1.getSalary());
 
 
 
